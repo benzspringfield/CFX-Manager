@@ -167,8 +167,8 @@
  "CVX": {
   "src": "fv",
   "cur": "$",
-  "recom": 1.57,
-  "tgt": 246.6
+  "recom": 1.61,
+  "tgt": 244.88
  },
  "JPM": {
   "src": "fv",
@@ -192,7 +192,7 @@
   "src": "fv",
   "cur": "$",
   "recom": 1.23,
-  "tgt": 639.36
+  "tgt": 637.4
  },
  "BRK.B": {
   "src": "fv",
@@ -210,25 +210,25 @@
   "src": "fv",
   "cur": "$",
   "recom": 1.91,
-  "tgt": 810.75
+  "tgt": 800.5
  },
  "COST": {
   "src": "fv",
   "cur": "$",
-  "recom": 2.12,
+  "recom": 2.11,
   "tgt": 1133.88
  },
  "VLO": {
   "src": "fv",
   "cur": "$",
-  "recom": 2.5,
-  "tgt": 412.93
+  "recom": 2.38,
+  "tgt": 406.29
  },
  "MO": {
   "src": "fv",
   "cur": "$",
-  "recom": 2.67,
-  "tgt": 74.4
+  "recom": 2.69,
+  "tgt": 75.0
  },
  "9988.HK": {
   "src": "yh",

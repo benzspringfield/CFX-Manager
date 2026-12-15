@@ -1,22 +1,22 @@
 {
- "asof": "2026-12-14 15:25",
+ "asof": "2026-12-15 20:07",
  "scores": {
-  "oil": 88.67,
-  "commodities": 28.4,
-  "SPX": 4.19,
-  "gold": -15.07,
-  "US$": 12.1,
-  "HY": -5.53,
-  "IG": -5.72,
-  "govt": -4.61,
-  "EM": 4.82,
-  "bitcoin": -48.7
+  "oil": 84.95,
+  "commodities": 27.32,
+  "SPX": 1.8,
+  "gold": -14.02,
+  "US$": 11.93,
+  "HY": -5.63,
+  "IG": -5.58,
+  "govt": -4.22,
+  "EM": 0.76,
+  "bitcoin": -50.58
  },
  "tripwires": [
   {
    "label": "MAGS",
    "level": "< 60",
-   "value": 63.65,
+   "value": 62.33,
    "triggered": false,
    "approx": false,
    "meaning": "mega-cap AI นำลง → summer risk-off"
@@ -32,7 +32,7 @@
   {
    "label": "Gold",
    "level": "< 4000",
-   "value": 3652.0,
+   "value": 3697.0,
    "triggered": true,
    "approx": true,
    "meaning": "จุดเข้า ('USD a rent') — ประเมินจาก GLD"
@@ -47,18 +47,18 @@
    "Stagflation ●"
   ],
   "parts": {
-   "DBC": 28.4,
-   "XLI": 5.49,
-   "XLP": 15.07
+   "DBC": 27.32,
+   "XLI": 3.27,
+   "XLP": 13.65
   }
  },
  "bullBear": {
-  "value": 4.2,
+  "value": 3.7,
   "note": "proxy composite (SPY·HYG·RSP เทียบ 200DMA จาก Finviz) — ไม่ใช่ BofA B&B จริง",
   "parts": {
-   "momentum": -3.39,
-   "credit": -3.45,
-   "breadth": 1.2
+   "momentum": -5.61,
+   "credit": -3.52,
+   "breadth": -0.75
   }
  }
 }
