@@ -1,16 +1,16 @@
 {
- "asof": "2026-12-15 20:07",
+ "asof": "2026-12-16 12:11",
  "scores": {
-  "oil": 84.95,
-  "commodities": 27.32,
-  "SPX": 1.8,
-  "gold": -14.02,
-  "US$": 11.93,
-  "HY": -5.63,
-  "IG": -5.58,
-  "govt": -4.22,
-  "EM": 0.76,
-  "bitcoin": -50.58
+  "oil": 87.03,
+  "commodities": 27.06,
+  "SPX": 1.56,
+  "gold": -15.45,
+  "US$": 12.48,
+  "HY": -5.66,
+  "IG": -5.62,
+  "govt": -4.23,
+  "EM": 0.91,
+  "bitcoin": -52.14
  },
  "tripwires": [
   {
@@ -32,7 +32,7 @@
   {
    "label": "Gold",
    "level": "< 4000",
-   "value": 3697.0,
+   "value": 3636.0,
    "triggered": true,
    "approx": true,
    "meaning": "จุดเข้า ('USD a rent') — ประเมินจาก GLD"
@@ -47,18 +47,18 @@
    "Stagflation ●"
   ],
   "parts": {
-   "DBC": 27.32,
-   "XLI": 3.27,
-   "XLP": 13.65
+   "DBC": 27.06,
+   "XLI": 3.21,
+   "XLP": 12.86
   }
  },
  "bullBear": {
-  "value": 3.7,
+  "value": 3.6,
   "note": "proxy composite (SPY·HYG·RSP เทียบ 200DMA จาก Finviz) — ไม่ใช่ BofA B&B จริง",
   "parts": {
-   "momentum": -5.61,
-   "credit": -3.52,
-   "breadth": -0.75
+   "momentum": -5.83,
+   "credit": -3.55,
+   "breadth": -0.91
   }
  }
 }
